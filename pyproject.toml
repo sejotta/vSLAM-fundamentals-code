@@ -33,7 +33,7 @@ learned = ["torch>=2.0"]
 dev = ["pytest>=7"]
 
 [project.urls]
-Repository = "https://github.com/sejotta/vSLAM-fundamentals"
+Repository = "https://github.com/sejotta/vSLAM-fundamentals-code"
 
 [tool.setuptools.packages.find]
 include = ["vslam*"]

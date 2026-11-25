@@ -287,8 +287,9 @@ geometry; the result is a qualitative reconstruction, not a metric evaluation.
 ## Presentación interactiva
 
 La guía visual de los dos entregables está publicada en
-**https://sejotta.github.io/vSLAM-fundamentals/** y su fuente está en
-[`docs/index.html`](docs/index.html). GitHub Pages sirve la carpeta `/docs`.
+**https://sejotta.github.io/vSLAM-fundamentals/**. La web vive en un
+repositorio público separado; este repositorio guarda el código y la
+documentación técnica.
 
 ---
 
